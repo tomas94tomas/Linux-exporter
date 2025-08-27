@@ -1,0 +1,9 @@
+---
+
+# file: linux_server_sensus2_live_portal.yml
+- hosts: FLT-Prometheus
+  vars:
+    ansible_python_interpreter: /usr/bin/python3
+    become: true
+  roles:
+    - linux_server_sensus2_live_portal

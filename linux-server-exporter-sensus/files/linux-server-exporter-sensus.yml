@@ -1,0 +1,8 @@
+global:
+    scrape_timeout_offset: 500ms
+    min_interval: 15s
+    max_connections: 3
+    max_idle_connections: 3
+
+target:
+  scrape_url: 'http://192.168.231.140:9100/metrics'

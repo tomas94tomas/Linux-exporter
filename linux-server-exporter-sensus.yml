@@ -1,0 +1,8 @@
+---
+# file: linux-exporter.yml
+- hosts: FLT-Prometheus
+  vars:
+    ansible_python_interpreter: /usr/bin/python3
+    become: true
+  roles:
+    - linux-server-exporter-sensus
